@@ -61,7 +61,7 @@ const Input = forwardRef(({
             placeholder:text-[var(--text-muted)]
             focus:bg-[var(--bg-surface)]
             focus:border-[var(--border-focus)]
-            focus:ring-4
+            focus:ring-2
             focus:ring-[var(--ring-primary)]
             disabled:opacity-50 disabled:cursor-not-allowed
             ${error

@@ -52,7 +52,7 @@
   ================================= */
   --border-color: #e2e8f0;
   --border-light: #f1f5f9;
-  --border-focus: var(--color-primary);
+  --border-focus: var(--color-secondary);
 
   /* =================================
      TYPOGRAPHY

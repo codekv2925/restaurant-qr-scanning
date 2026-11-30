@@ -10,6 +10,10 @@ import ManagerDashboard from "../pages/roles/restaurant-manager/Dashboard";
 import ServiceDashboard from "../pages/roles/service-staff/Dashboard";
 import KitchenDashboard from "../pages/roles/kitchen-staff/Dashboard";
 
+import RestaurantList from "../pages/restaurants/RestaurantList";
+import AddRestaurant from "../pages/restaurants/AddRestaurant";
+import EditRestaurant from "../pages/restaurants/EditRestaurant";
+
 export default function App() {
   return (
     <BrowserRouter>
@@ -19,7 +23,7 @@ export default function App() {
         <Route path="/login" element={<Login />} />
 
         {/* Default Route */}
-        <Route path="/" element={<Navigate to="/dashboard" replace />} />
+        <Route path="/" element={<Navigate to="/login" replace />} />
 
         {/* Dashboard Routes */}
         <Route element={<PanelLayout />}>
@@ -27,6 +31,10 @@ export default function App() {
           <Route path="/manager/dashboard" element={<ManagerDashboard />} />
           <Route path="/service/dashboard" element={<ServiceDashboard />} />
           <Route path="/kitchen/dashboard" element={<KitchenDashboard />} />
+
+          <Route path="/restaurants" element={<RestaurantList />} />
+          <Route path="/restaurants/create" element={<AddRestaurant />}/>
+          <Route path="/restaurants/:id/edit" element={<EditRestaurant />}/>
         </Route>
 
         {/* Not Found */}

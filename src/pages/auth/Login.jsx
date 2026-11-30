@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import Input from "../../components/ui/input/Input";
 import Button from "../../components/ui/button/Button";
+import { Link } from "react-router-dom";
 
 export default function Login({ onLogin }) {
   const [email, setEmail] = useState("");
@@ -214,7 +215,7 @@ export default function Login({ onLogin }) {
 
               {/* LOGIN BUTTON */}
 
-              <Button
+              {/* <Button
                 type="submit"
                 variant="primary"
                 size="lg"
@@ -222,7 +223,26 @@ export default function Login({ onLogin }) {
                 rightIcon={ArrowRight}
               >
                 Sign In
-              </Button>
+              </Button> */}
+
+              <Link
+                to="/owner/dashboard"
+                className="
+                  inline-flex w-full items-center justify-center gap-2
+                  rounded-xl border border-[var(--primary-color)]
+                  bg-[var(--primary-color)]
+                  px-6 py-3
+                  text-sm font-semibold text-success
+                  shadow-sm
+                  transition-all duration-200
+                  hover:bg-[var(--primary-hover)]
+                  hover:shadow-md
+                  active:scale-[0.98]
+                "
+              >
+                Sign In
+                <ArrowRight size={18} />
+              </Link>
 
             </form>
 
